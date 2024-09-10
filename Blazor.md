@@ -2,10 +2,6 @@
 
 _introduction_
 
-## Libraries
-
-
-
 ## References
 
 - [How to publish a Blazor Webassembly page to GitHub Pages (repository)](https://github.com/TenaciousDev/BlazorGitHubPagesDemo)
